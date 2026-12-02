@@ -40,10 +40,3 @@ Cross-Platform Web Developer
 ## GitHub Stats
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=cn-Ky&theme=null" alt="GitHub Streak" />
-
-
-
-## GitHub Activity Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=cn-Ky&radius=16&theme=github&area=true&order=5" height="300" alt="activity-graph" />
-
