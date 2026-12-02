@@ -3,6 +3,8 @@
 
 Cross-Platform Web Developer
 
+[![Buy me AI tokens](https://buymeatokens.com/api/badge/cn-ky)](https://buymeatokens.com/cn-ky?ref=badge)
+
 ## Skills
 
 <p align="left">
