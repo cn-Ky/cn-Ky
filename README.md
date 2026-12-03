@@ -1,4 +1,4 @@
-# Hi 👋, I'm Can K.
+# Hi 👋 I'm Can K.
 ### Web Dev.
 
 Cross-Platform Web Developer
